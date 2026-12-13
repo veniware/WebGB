@@ -6,31 +6,6 @@ A Game Boy / Game Boy Color / Game Boy Advance emulator written in plain
 JavaScript. It runs entirely in the browser: no server-side processing, no
 build step and no dependencies.
 
-> **Status:** Game Boy, Game Boy Color and Game Boy Advance games run. No
-> BIOS file is needed: the GBA's BIOS functions are built in (you can load a
-> dump of your own console's BIOS in the settings).
-
-## Running
-
-Open **https://veniware.github.io/WebGB/** in a browser. Nothing to install:
-the site is published with GitHub Pages straight from the `main` branch, and
-your ROMs, saved games and snapshots stay in your browser's storage.
-
-### Development
-
-To work on the code, serve the folder locally (browsers block ES modules and
-AudioWorklets on `file://`):
-
-```sh
-npm start                 # http://localhost:8080 (no dependencies needed)
-npm test                  # tests (Node 20+)
-npm run fetch-test-roms   # optional: download test ROMs for the accuracy tests
-```
-
-`npm test` also runs open-source test ROMs (Blargg's tests, the Mooneye Test
-Suite, Mealybug, the acid2 tests, SameSuite, AGE, GBMicrotest and more; for
-the GBA, jsmolka's gba-tests) when they have been downloaded to `tests/roms/`.
-
 ## Features
 
 - **Game Boy and Game Boy Color:** CPU, timer, DMA, interrupts and graphics
